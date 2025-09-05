@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Chancelle Kabisa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Chancelle Kabisa</div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="cv.html" class="nav-link">CV</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Retour à l'accueil
+            </a>
+
+            <!-- Header -->
+            <div class="page-header">
+                <h1 class="page-title">Contactez-moi</h1>
+                <p class="page-subtitle">
+                    Vous avez un projet en tête ? Une question ? N'hésitez pas à me contacter. 
+                    Je serais ravie de discuter avec vous !
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="card">
+                        <h2 class="card-title">Envoyez-moi un message</h2>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Nom complet</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="Votre nom" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="votre@email.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Sujet</label>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="Sujet de votre message" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="6" placeholder="Décrivez votre projet ou votre demande..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-paper-plane"></i> Envoyer le message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-section">
+                    <!-- Contact Details -->
+                    <div class="card">
+                        <h2 class="card-title">Mes coordonnées</h2>
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h3 class="contact-title">Email</h3>
+                                    <p class="contact-value">chancellekabisa67@gmail.com</p>
+                                    <p class="contact-note">Je réponds généralement sous 24h</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h3 class="contact-title">Téléphone</h3>
+                                    <p class="contact-value">+243850135536</p>
+                                    <p class="contact-note">Disponible du lundi au vendredi</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h3 class="contact-title">Localisation</h3>
+                                    <p class="contact-value">Congo, Kinshasa</p>
+                                    <p class="contact-note">Disponible pour du remote</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="card">
+                        <h2 class="card-title">Suivez-moi</h2>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <div class="social-icon">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                                <div class="social-text">
+                                    <h3 class="social-title">LinkedIn</h3>
+                                    <p class="social-description">Connectons-nous professionnellement</p>
+                                </div>
+                            </a>
+                            <a href="#" class="social-link">
+                                <div class="social-icon">
+                                    <i class="fab fa-github"></i>
+                                </div>
+                                <div class="social-text">
+                                    <h3 class="social-title">GitHub</h3>
+                                    <p class="social-description">Découvrez mes projets open source</p>
+                                </div>
+                            </a>
+                            <a href="#" class="social-link">
+                                <div class="social-icon">
+                                    <i class="fab fa-twitter"></i>
+                                </div>
+                                <div class="social-text">
+                                    <h3 class="social-title">Twitter</h3>
+                                    <p class="social-description">Suivez mes actualités tech</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Availability -->
+                    <div class="availability-card">
+                        <h2 class="availability-title">Disponibilité</h2>
+                        <p class="availability-text">
+                            Je suis actuellement disponible pour de nouveaux projets freelance 
+                            et des collaborations à long terme.
+                        </p>
+                        <div class="availability-status">
+                            <div class="status-indicator"></div>
+                            <span class="status-text">Disponible pour de nouveaux projets</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

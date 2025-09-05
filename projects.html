@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - Chancelle Kabisa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Chancelle Kabisa</div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="projects.html" class="nav-link active">Projets</a>
+                <a href="cv.html" class="nav-link">CV</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Retour à l'accueil
+            </a>
+
+            <!-- Header -->
+            <div class="page-header">
+                <h1 class="page-title">Mes Projets</h1>
+                <p class="page-subtitle">
+                    Découvrez une sélection de mes réalisations récentes, des applications web 
+                    aux solutions mobiles, en passant par des sites vitrines et des applications interactives.
+                </p>
+            </div>
+
+            <!-- Filter Categories -->
+            <div class="filter-categories">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="website">Sites Web</button>
+                <button class="filter-btn" data-filter="webapp">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            </div>
+
+            <!-- Featured Projects -->
+            <section class="featured-projects">
+                <h2 class="section-title">Projets Phares</h2>
+                <div class="featured-grid">
+                    <div class="featured-card" data-category="ecommerce">
+                        <img src="/placeholder.svg?height=300&width=500&text=E-commerce+Platform" alt="E-commerce Platform" class="featured-image">
+                        <div class="featured-badge">E-commerce</div>
+                        <div class="featured-content">
+                            <div class="featured-header">
+                                <h3 class="featured-title">E-commerce Platform</h3>
+                                <span class="featured-date">2024</span>
+                            </div>
+                            <p class="featured-description">
+                                Plateforme e-commerce complète avec gestion des produits, panier, paiements et administration. 
+                                Interface moderne et responsive avec dashboard administrateur.
+                            </p>
+                            <div class="featured-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">PHP</span>
+                            </div>
+                            <div class="featured-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Voir le projet
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i> Code source
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-card" data-category="webapp">
+                        <img src="/placeholder.svg?height=300&width=500&text=Task+Management+App" alt="Task Management App" class="featured-image">
+                        <div class="featured-badge">Web App</div>
+                        <div class="featured-content">
+                            <div class="featured-header">
+                                <h3 class="featured-title">Task Management App</h3>
+                                <span class="featured-date">2023</span>
+                            </div>
+                            <p class="featured-description">
+                                Application de gestion de tâches collaborative avec système de notifications en temps réel, 
+                                attribution de tâches et suivi de progression.
+                            </p>
+                            <div class="featured-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">WebSocket</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                            <div class="featured-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Voir le projet
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i> Code source
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- All Projects -->
+            <section class="all-projects">
+                <h2 class="section-title">Tous les Projets</h2>
+                <div class="projects-grid" id="projects-grid">
+                    <div class="project-card" data-category="website">
+                        <img src="/placeholder.svg?height=200&width=400&text=Portfolio+Designer" alt="Portfolio Designer" class="project-image">
+                        <div class="project-badge">Site Web</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Portfolio Designer</h3>
+                                <span class="project-date">2023</span>
+                            </div>
+                            <p class="project-description">
+                                Site portfolio pour une designer graphique avec galerie interactive et animations CSS avancées.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Demo
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="webapp">
+                        <img src="/placeholder.svg?height=200&width=400&text=Restaurant+Management" alt="Restaurant Management" class="project-image">
+                        <div class="project-badge">Web App</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Restaurant Management</h3>
+                                <span class="project-date">2023</span>
+                            </div>
+                            <p class="project-description">
+                                Application web pour la gestion d'un restaurant avec système de réservations et menu dynamique.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Demo
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="mobile">
+                        <img src="/placeholder.svg?height=200&width=400&text=Fitness+PWA" alt="Fitness PWA" class="project-image">
+                        <div class="project-badge">Mobile</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Fitness PWA</h3>
+                                <span class="project-date">2022</span>
+                            </div>
+                            <p class="project-description">
+                                Application web progressive de fitness avec suivi d'entraînements et programmes personnalisés.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">PWA</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Service Worker</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Demo
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="website">
+                        <img src="/placeholder.svg?height=200&width=400&text=Corporate+Website" alt="Corporate Website" class="project-image">
+                        <div class="project-badge">Site Web</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Corporate Website</h3>
+                                <span class="project-date">2022</span>
+                            </div>
+                            <p class="project-description">
+                                Site vitrine corporate avec animations modernes et optimisation SEO avancée.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-external-link-alt"></i> Demo
+                                </a>
+                                <a href="#" class="btn btn-outline btn-sm">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <div class="projects-cta">
+                <h2 class="cta-title">Vous avez un projet en tête ?</h2>
+                <p class="cta-description">
+                    Ces réalisations vous inspirent ? Discutons de votre projet et créons 
+                    ensemble quelque chose d'exceptionnel.
+                </p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-secondary">Démarrer un projet</a>
+                    <a href="cv.html" class="btn btn-outline">Voir mon CV</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
